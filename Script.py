@@ -17,7 +17,9 @@ import spotipy
 from spotipy.oauth2 import SpotifyOAuth
 from yt_dlp import YoutubeDL
 
-
+os.environ["SPOTIPY_CLIENT_ID"] = ""
+os.environ["SPOTIPY_CLIENT_SECRET"] = ""
+os.environ["SPOTIPY_REDIRECT_URI"] = "http://127.0.0.1:9090"
 
 sp = spotipy.Spotify(
     auth_manager=SpotifyOAuth(
